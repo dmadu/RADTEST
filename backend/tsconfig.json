@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "lib": ["ES2022"],
+    "rootDir": ".",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "declaration": false,
+    "sourceMap": false,
+    "types": ["node"]
+  },
+  "include": ["app.ts", "api/**/*.ts", "config/**/*.ts", "lib/**/*.ts", "types/**/*.d.ts"],
+  "exclude": ["node_modules", "dist", "public", "test"],
+  "ts-node": {
+    "files": true,
+    "transpileOnly": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generators": {
+    "modules": {}
+  },
+  "hooks": {
+    "session": false,
+    "orm": false,
+    "sockets": false,
+    "pubsub": false,
+    "grunt": false,
+    "views": false,
+    "i18n": false
+  }
+}
